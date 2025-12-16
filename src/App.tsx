@@ -111,7 +111,7 @@ const handlerChangeTheme = (newTheme: string) => {
   <CardHeader >
     <Flex >
       <Flex flex='1' gap='4' alignItems='center' flexDirection={'column'} >
-        <Avatar _hover={{boxShadow:'#06024f 1px 1px 10px'}} name='حامی تیم' size='2xl' boxShadow={'white 1px 1px 10px'} src='public/images/Logo-haami.jpg' />
+        <Avatar _hover={{boxShadow:'#06024f 1px 1px 10px'}} name='حامی تیم' size='2xl' boxShadow={'white 1px 1px 10px'} src='/Images/Logo-haami.jpg' />
         <Box>
           <Heading className="font-text" fontSize={'20px'} color={'#f8f9fd'} textShadow={'.1px .1px 10px #06024f'}>حامی، گروه تخصصی رزرو هتل</Heading>
         </Box>
@@ -133,7 +133,7 @@ const handlerChangeTheme = (newTheme: string) => {
     <IconButton onClick={handlerButtonTelegram} w={'50px'} h={'50px'} aria-label='telegram' icon={<FaTelegramPlane/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}} />
     </Tooltip>
     <Tooltip label='ایتا' borderRadius={'10px'} color={'white'}>
-    <Button onClick={handlerButtonEitaa} w={'50px'} h={'50px'} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}}><Image h={'14px'}  src='public/images/eitaa.png'/></Button>
+    <Button onClick={handlerButtonEitaa} w={'50px'} h={'50px'} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}}><Image h={'14px'}  src='/Images/eitaa.png'/></Button>
     </Tooltip>
     <Tooltip  label='سوالات متداول' borderRadius={'10px'} color={'white'}>
     <IconButton onClick={onOpenQuestion} w={'50px'} h={'50px'} aria-label='questions' icon={<TbZoomQuestion/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}} />
