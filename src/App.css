@@ -19,6 +19,7 @@
   text-align: center;
   flex-direction: column;
   background: #f8f9fd40;
+    color: white !important;
 }
 
 .light_bg{
@@ -27,6 +28,7 @@
 
 .dark_bg{
   background-color: #00000040 !important;
+
 }
 
 .bg_defualt{
@@ -47,6 +49,7 @@
 
 .bg_items_defualt{
   background: #06024f !important;
+  color: white !important;
 }
 
 .bg_items_pink{

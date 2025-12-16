@@ -105,37 +105,37 @@ const handlerChangeTheme = (newTheme: string) => {
 
   return (
     <>
-    <Box display={'flex'} flexDirection={'column'} width={'100%'} height={'100%'} p={0} m={0} className={theme}>
+    <Box display={'flex'} flexDirection={'column'} width={'100%'} height={'100%'} p={0} m={0}  className={theme}>
     <IconButton onClick={onOpenTheme} p={'10px'} m={'20px'} w={'50px'} h={'50px'} aria-label='change-theme' icon={<FaPaintRoller color={'#f8f9fd'}/>} background={'none'} _hover={{background:'#f8f9fd40'}}  />
     <Card  w={'500px'} border={'none'} className={`${themeDl} animation-opa`} m={'60px auto'} alignItems={'center'} p={'50px 0'}>
   <CardHeader >
     <Flex >
       <Flex flex='1' gap='4' alignItems='center' flexDirection={'column'} >
-        <Avatar _hover={{boxShadow:'#06024f 1px 1px 10px'}} name='حامی تیم' size='2xl' boxShadow={'white 1px 1px 10px'} src='/images/Logo-haami.jpg' />
+        <Avatar _hover={{boxShadow:'#06024f 1px 1px 10px'}} name='حامی تیم' size='2xl' boxShadow={'white 1px 1px 10px'} src='public/images/Logo-haami.jpg' />
         <Box>
           <Heading className="font-text" fontSize={'20px'} color={'#f8f9fd'} textShadow={'.1px .1px 10px #06024f'}>حامی، گروه تخصصی رزرو هتل</Heading>
         </Box>
         <Box p={'8px'} className={themeItems} borderRadius={'50px'}>
-          <Text className="font-text " color={'#f8f9fd'} fontSize={'17px'}>برای اقامتی خوب، حامی-تیم</Text>
+          <Text className="font-text "  fontSize={'17px'}>برای اقامتی خوب، حامی-تیم</Text>
         </Box>
       </Flex>
       
     </Flex>
   </CardHeader>
   <CardBody w={'90%'} display={'flex'} flexWrap={'wrap'} justifyContent={'space-around'}  alignItems={'center'} >
-    <Tooltip label='تماس با ما' borderRadius={'10px'} color={'black'}>
+    <Tooltip label='تماس با ما' borderRadius={'10px'} color={'whitew'}>
     <IconButton onClick={onOpenPhone} w={'50px'} h={'50px'} aria-label='phone_numbers' icon={<AiOutlinePhone/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}}  />
     </Tooltip>
-    <Tooltip label='خط اصلی شرکت' borderRadius={'10px'} color={'black'}>
+    <Tooltip label='خط اصلی شرکت' borderRadius={'10px'} color={'white'}>
     <IconButton onClick={handlerButtonMainLineCompany} w={'50px'} h={'50px'} aria-label='compony-phone' icon={<GiRotaryPhone/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}} />
     </Tooltip>
-    <Tooltip label='تلگرام' borderRadius={'10px'} color={'black'}>
+    <Tooltip label='تلگرام' borderRadius={'10px'} color={'white'}>
     <IconButton onClick={handlerButtonTelegram} w={'50px'} h={'50px'} aria-label='telegram' icon={<FaTelegramPlane/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}} />
     </Tooltip>
-    <Tooltip label='ایتا' borderRadius={'10px'} color={'black'}>
-    <Button onClick={handlerButtonEitaa} w={'50px'} h={'50px'} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}}><Image h={'14px'}  src='/images/eitaa.png'/></Button>
+    <Tooltip label='ایتا' borderRadius={'10px'} color={'white'}>
+    <Button onClick={handlerButtonEitaa} w={'50px'} h={'50px'} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}}><Image h={'14px'}  src='public/images/eitaa.png'/></Button>
     </Tooltip>
-    <Tooltip  label='سوالات متداول' borderRadius={'10px'} color={'black'}>
+    <Tooltip  label='سوالات متداول' borderRadius={'10px'} color={'white'}>
     <IconButton onClick={onOpenQuestion} w={'50px'} h={'50px'} aria-label='questions' icon={<TbZoomQuestion/>} className={themeItems} _hover={{color:'#06024f',background:'#f8f9fd40 !important'}} />
     </Tooltip>
   </CardBody> 
@@ -152,10 +152,10 @@ const handlerChangeTheme = (newTheme: string) => {
             </AlertDialogHeader>
 
             <AlertDialogBody w={'100%'}>
-              <Button onClick={handlerButtonResponsivenessPhone} w={'100%'} p={'5px'} background={'none'} className={themeItems} m={'0'} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><FaPhoneVolume/><Text className="font-text" marginRight={'10px'}>پاسخگویی از 9 صبح تا 9 شب</Text></Box><Text className="font-text" >051-91690169</Text></Button>
-              <Button onClick={handlerButtonMadadyPhone} w={'100%'} p={'5px'} background={'none'} m={'0'} className={themeItems} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><IoPhonePortraitOutline/><Text className="font-text"  marginRight={'10px'}>آقای مددی</Text></Box><Text className="font-text">09353160169</Text></Button>
-              <Button onClick={handlerButtonArabiPhone} w={'100%'} p={'5px'} background={'none'} m={'0'}  className={themeItems}display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><IoPhonePortraitOutline/><Text className="font-text" marginRight={'10px'}>خانم عربی</Text></Box><Text className="font-text">09351630169</Text></Button>
-              <Button onClick={handlerButtonManagement} w={'100%'} p={'5px'} background={'none'} m={'0'}  className={themeItems} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><LuMessageSquareMore/><Text className="font-text" marginRight={'10px'}>ارتباط با مدیریت</Text></Box><Text className="font-text">09150100898</Text></Button>
+              <Button onClick={handlerButtonResponsivenessPhone} w={'100%'} p={'5px'} background={'none'} className={themeItems} m={'0'} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><FaPhoneVolume color={'#f8f9fd'}/><Text className="font-text" marginRight={'10px'}>پاسخگویی از 9 صبح تا 9 شب</Text></Box><Text className="font-text" >051-91690169</Text></Button>
+              <Button onClick={handlerButtonMadadyPhone} w={'100%'} p={'5px'} background={'none'} m={'0'} className={themeItems} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><IoPhonePortraitOutline color={'#f8f9fd'}/><Text className="font-text"  marginRight={'10px'}>آقای مددی</Text></Box><Text className="font-text">09353160169</Text></Button>
+              <Button onClick={handlerButtonArabiPhone} w={'100%'} p={'5px'} background={'none'} m={'0'}  className={themeItems}display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><IoPhonePortraitOutline color={'#f8f9fd'}/><Text className="font-text" marginRight={'10px'}>خانم عربی</Text></Box><Text className="font-text">09351630169</Text></Button>
+              <Button onClick={handlerButtonManagement} w={'100%'} p={'5px'} background={'none'} m={'0'}  className={themeItems} display={'flex'}  justifyContent={'space-between'}><Box display={'flex'}  alignItems={'center'}><LuMessageSquareMore color={'#f8f9fd'}/><Text className="font-text" marginRight={'10px'}>ارتباط با مدیریت</Text></Box><Text className="font-text">09150100898</Text></Button>
                             
             </AlertDialogBody>
 
